@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "cockroach_racing_game", "cockroach_racing_game\cockroach_racing_game.csproj", "{FEF7D55F-E7FF-44C9-AB17-15386CA98D85}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FEF7D55F-E7FF-44C9-AB17-15386CA98D85}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FEF7D55F-E7FF-44C9-AB17-15386CA98D85}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FEF7D55F-E7FF-44C9-AB17-15386CA98D85}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FEF7D55F-E7FF-44C9-AB17-15386CA98D85}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {D24D02DF-EEF6-4864-B595-A53FFB7DEEFB}
+	EndGlobalSection
+EndGlobal
